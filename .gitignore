@@ -9,4 +9,6 @@ venv/
 *.db
 .DS_Store
 .idea/
-.vscode/
+.vscode/.venv/
+venv/
+env/
